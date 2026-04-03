@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Léo Antoine — Web Designer & Concepteur Digital</title>
+  <meta name="description" content="Je conçois des sites web modernes qui convertissent. Maquette sur mesure, accompagnement stratégique et réalisation via mon équipe.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ========== NAV ========== -->
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#" class="logo">LÉO<span>.</span></a>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#services">Services</a></li>
+        <!--<li><a href="#portfolio">Portfolio</a></li>-->
+        <li><a href="#process">Processus</a></li>
+        <!-- <li><a href="#testimonials">Avis</a></li> -->
+        <li><a href="#contact" class="nav__cta">Devis gratuit</a></li>
+      </ul>
+      <button class="nav__burger" id="burger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero">
+    <div class="hero__glow"></div>
+    <div class="hero__grid-overlay"></div>
+    <div class="hero__inner">
+
+      <div class="hero__left">
+        <div class="hero__pill">
+          <span class="hero__pill-dot"></span>
+          Disponible pour de nouveaux projets
+        </div>
+        <h1 class="hero__title">
+          Je conçois des<br>
+          <span class="hero__accent">sites web modernes</span><br>
+          qui convertissent
+        </h1>
+        <p class="hero__tagline">Maquette sur mesure, pilotage stratégique et mise en ligne via mon équipe.</p>
+        <div class="hero__btns">
+          <a href="#portfolio" class="btn btn--red btn--lg">
+            Voir mes réalisations
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="#contact" class="btn btn--outline btn--lg">Demander un devis</a>
+        </div>
+        <div class="hero__stats">
+          <div class="hero__stat">
+            <div class="stat-num"><span class="counter" data-target="50">0</span><em>+</em></div>
+            <p>Projets livrés</p>
+          </div>
+          <div class="stat-div"></div>
+          <div class="hero__stat">
+            <div class="stat-num"><span class="counter" data-target="98">0</span><em>%</em></div>
+            <p>Satisfaction client</p>
+          </div>
+          <div class="stat-div"></div>
+          <div class="hero__stat">
+            <div class="stat-num"><span class="counter" data-target="5">0</span><em> ans</em></div>
+            <p>D'expérience</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__right">
+        <div class="hero__mockup">
+          <div class="browser">
+            <div class="browser__bar">
+              <div class="browser__dots">
+                <span class="dot dot--r"></span>
+                <span class="dot dot--y"></span>
+                <span class="dot dot--g"></span>
+              </div>
+              <div class="browser__url">https://mon-site.fr</div>
+            </div>
+            <div class="browser__body">
+              <div class="b-nav-bar"></div>
+              <div class="b-hero-area">
+                <div class="b-line b-line--xl"></div>
+                <div class="b-line b-line--lg"></div>
+                <div class="b-line b-line--md"></div>
+                <div class="b-btns">
+                  <div class="b-btn b-btn--red"></div>
+                  <div class="b-btn b-btn--out"></div>
+                </div>
+              </div>
+              <div class="b-cards">
+                <div class="b-card"></div>
+                <div class="b-card b-card--hl"></div>
+                <div class="b-card"></div>
+              </div>
+            </div>
+          </div>
+          <div class="badge badge--1">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#E50914" stroke-width="2.5"><path d="M20 7L9 18l-5-5"/></svg>
+            Livré en 14 jours
+          </div>
+          <div class="badge badge--2">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#E50914" stroke-width="2"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+            +147% de leads
+          </div>
+        </div>
+      </div>
+
+    </div>
+    <div class="hero__scroll">
+      <div class="hero__scroll-bar"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ========== SERVICES ========== -->
+  <section class="section services" id="services">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">— Ce que je fais</span>
+        <h2>Mes <span class="red">Services</span></h2>
+        <p>De la maquette à la mise en ligne, je pilote chaque étape pour un site clair, cohérent et orienté résultat.</p>
+      </div>
+      <div class="svc-grid">
+
+        <article class="svc reveal">
+          <span class="svc__num">01</span>
+          <div class="svc__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="3" y="3" width="18" height="18"/><path d="M3 9h18M9 21V9"/>
+            </svg>
+          </div>
+          <h3>Maquette UI/UX</h3>
+          <p class="svc__sub">Design sur mesure & expérience fluide</p>
+          <ul>
+            <li>Interface claire, moderne et alignée à votre image</li>
+            <li>Parcours utilisateur pensé pour guider l'action</li>
+            <li>Prototype interactif sur Figma avant validation</li>
+          </ul>
+          <a href="#contact" class="svc__more">En savoir plus <span>→</span></a>
+        </article>
+
+        <article class="svc svc--hot reveal">
+          <span class="svc__badge">Populaire</span>
+          <span class="svc__num">02</span>
+          <div class="svc__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/>
+            </svg>
+          </div>
+          <h3>Conception Web</h3>
+          <p class="svc__sub">Structure stratégique & conversion</p>
+          <ul>
+            <li>Architecture de site claire et efficace</li>
+            <li>Hiérarchie visuelle pensée pour convertir</li>
+            <li>Contenus et parcours optimisés pour l'action</li>
+          </ul>
+          <a href="#contact" class="svc__more">En savoir plus <span>→</span></a>
+        </article>
+
+        <article class="svc reveal">
+          <span class="svc__num">03</span>
+          <div class="svc__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/>
+              <circle cx="9" cy="7" r="4"/>
+              <path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/>
+            </svg>
+          </div>
+          <h3>Gestion de Projet</h3>
+          <p class="svc__sub">Suivi client & coordination technique</p>
+          <ul>
+            <li>Un interlocuteur unique du cadrage à la livraison</li>
+            <li>Coordination fluide avec l'équipe technique</li>
+            <li>Suivi, validation et livraison clé en main</li>
+          </ul>
+          <a href="#contact" class="svc__more">En savoir plus <span>→</span></a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PORTFOLIO ========== -->
+  <!-- <section class="section portfolio" id="portfolio">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">— Mon travail</span>
+        <h2>Mes <span class="red">Réalisations</span></h2>
+        <p>Des maquettes, concepts et projets pensés pour l'impact, la clarté et la conversion.</p>
+      </div>
+      <div class="pf-filters">
+        <button class="pf-filter active" data-filter="all">Tous les projets</button>
+        <button class="pf-filter" data-filter="web">Sites Web</button>
+        <button class="pf-filter" data-filter="ux">UI/UX</button>
+        <button class="pf-filter" data-filter="ecom">E-commerce</button>
+      </div>
+      <div class="pf-grid">
+        <div class="pf-item reveal" data-cat="web">
+          <div class="pf-img"><div class="pf-thumb pf-thumb--1"></div>
+            <div class="pf-overlay">
+              <span class="pf-tag">Site Web</span>
+              <h4>Cabinet d'Avocats</h4>
+              <p>Conception & Réalisation</p>
+              <a href="#">Voir le projet →</a>
+            </div>
+          </div>
+        </div>
+        <div class="pf-item reveal" data-cat="ecom">
+          <div class="pf-img"><div class="pf-thumb pf-thumb--2"></div>
+            <div class="pf-overlay">
+              <span class="pf-tag">E-commerce</span>
+              <h4>Boutique Mode</h4>
+              <p>Conception & Réalisation</p>
+              <a href="#">Voir le projet →</a>
+            </div>
+          </div>
+        </div>
+        <div class="pf-item reveal" data-cat="ux">
+          <div class="pf-img"><div class="pf-thumb pf-thumb--3"></div>
+            <div class="pf-overlay">
+              <span class="pf-tag">UI/UX Design</span>
+              <h4>Dashboard SaaS</h4>
+              <p>Interface & Prototype</p>
+              <a href="#">Voir le projet →</a>
+            </div>
+          </div>
+        </div>
+        <div class="pf-item reveal" data-cat="web">
+          <div class="pf-img"><div class="pf-thumb pf-thumb--4"></div>
+            <div class="pf-overlay">
+              <span class="pf-tag">Site Web</span>
+              <h4>Restaurant Gastronomique</h4>
+              <p>Conception & Réalisation</p>
+              <a href="#">Voir le projet →</a>
+            </div>
+          </div>
+        </div>
+        <div class="pf-item reveal" data-cat="ecom">
+          <div class="pf-img"><div class="pf-thumb pf-thumb--5"></div>
+            <div class="pf-overlay">
+              <span class="pf-tag">E-commerce</span>
+              <h4>Cosmétiques Luxe</h4>
+              <p>Conception & Réalisation</p>
+              <a href="#">Voir le projet →</a>
+            </div>
+          </div>
+        </div>
+        <div class="pf-item reveal" data-cat="ux">
+          <div class="pf-img"><div class="pf-thumb pf-thumb--6"></div>
+            <div class="pf-overlay">
+              <span class="pf-tag">UI/UX Design</span>
+              <h4>Plateforme E-learning</h4>
+              <p>Interface & Prototype</p>
+              <a href="#">Voir le projet →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section> -->
+
+  <!-- ========== PROCESS ========== -->
+  <section class="section process" id="process">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">— Comment je travaille</span>
+        <h2>Mon <span class="red">Processus</span></h2>
+        <p>Un cadre clair pour concevoir, valider et livrer votre projet dans les meilleures conditions.</p>
+      </div>
+      <div class="proc-wrap">
+        <div class="proc-connector"></div>
+        <div class="proc-steps">
+          <div class="proc-step reveal">
+            <div class="proc-circle">01</div>
+            <h4>Prise de contact</h4>
+            <p>Premier échange pour cerner vos objectifs, vos attentes et votre positionnement.</p>
+          </div>
+          <div class="proc-step reveal">
+            <div class="proc-circle">02</div>
+            <h4>Analyse du besoin</h4>
+            <p>Analyse du besoin, du marché et du parcours le plus pertinent à proposer.</p>
+          </div>
+          <div class="proc-step reveal">
+            <div class="proc-circle">03</div>
+            <h4>Conception de la maquette</h4>
+            <p>Conception UI/UX sur Figma pour structurer une interface claire, moderne et crédible.</p>
+          </div>
+          <div class="proc-step reveal">
+            <div class="proc-circle">04</div>
+            <h4>Validation client</h4>
+            <p>Allers-retours ciblés pour affiner la maquette jusqu'à validation.</p>
+          </div>
+          <div class="proc-step reveal">
+            <div class="proc-circle">05</div>
+            <h4>Développement par mon équipe</h4>
+            <p>Intégration soignée et mise en ligne en coordination avec mon équipe technique.</p>
+          </div>
+          <div class="proc-step reveal">
+            <div class="proc-circle">06</div>
+            <h4>Livraison</h4>
+            <p>Livraison finale, mise en ligne et suivi pour un lancement fluide.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TESTIMONIALS ========== -->
+  <!--<section class="section testimonials" id="testimonials">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">— Ce qu'ils disent</span>
+        <h2>Témoignages <span class="red">Clients</span></h2>
+      </div>
+      <div class="testi-grid">
+        <article class="testi reveal">
+          <div class="testi__top">
+            <div class="stars">★★★★★</div>
+            <svg class="quote-icon" viewBox="0 0 32 32" fill="none">
+              <path d="M6 22c0-3.6 2.9-6.5 6.5-6.5V10C5.4 10 0 15.4 0 22.5V32h13V22H6zm19 0c0-3.6 2.9-6.5 6.5-6.5V10C24.4 10 19 15.4 19 22.5V32h13V22h-7z" fill="rgba(229,9,20,0.15)"/>
+            </svg>
+          </div>
+          <p>"Léo a transformé notre présence en ligne. Le site est moderne, rapide et génère 3x plus de leads qu'avant. Un travail exceptionnel, je recommande vivement."</p>
+          <div class="testi__author">
+            <div class="avatar">SC</div>
+            <div>
+              <strong>Sophie C.</strong>
+              <span>CEO, Agence Immobilière</span>
+            </div>
+          </div>
+        </article>
+        <article class="testi reveal">
+          <div class="testi__top">
+            <div class="stars">★★★★★</div>
+            <svg class="quote-icon" viewBox="0 0 32 32" fill="none">
+              <path d="M6 22c0-3.6 2.9-6.5 6.5-6.5V10C5.4 10 0 15.4 0 22.5V32h13V22H6zm19 0c0-3.6 2.9-6.5 6.5-6.5V10C24.4 10 19 15.4 19 22.5V32h13V22h-7z" fill="rgba(229,9,20,0.15)"/>
+            </svg>
+          </div>
+          <p>"Résultat bluffant pour notre boutique en ligne. Le design est premium et les ventes ont augmenté de 40% depuis le lancement. Très pro et très réactif."</p>
+          <div class="testi__author">
+            <div class="avatar">TM</div>
+            <div>
+              <strong>Thomas M.</strong>
+              <span>Fondateur, Brand Luxe</span>
+            </div>
+          </div>
+        </article>
+        <article class="testi reveal">
+          <div class="testi__top">
+            <div class="stars">★★★★★</div>
+            <svg class="quote-icon" viewBox="0 0 32 32" fill="none">
+              <path d="M6 22c0-3.6 2.9-6.5 6.5-6.5V10C5.4 10 0 15.4 0 22.5V32h13V22H6zm19 0c0-3.6 2.9-6.5 6.5-6.5V10C24.4 10 19 15.4 19 22.5V32h13V22h-7z" fill="rgba(229,9,20,0.15)"/>
+            </svg>
+          </div>
+          <p>"Un accompagnement irréprochable du début à la fin. Léo a su comprendre nos besoins et livrer un site qui dépasse toutes nos attentes. Délais tenus, communication parfaite."</p>
+          <div class="testi__author">
+            <div class="avatar">AL</div>
+            <div>
+              <strong>Antoine L.</strong>
+              <span>Directeur, Cabinet Conseil</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section> -->
+
+  <!-- ========== CONTACT ========== -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="contact-wrap">
+        <div class="contact-left">
+          <span class="eyebrow">— Travaillons ensemble</span>
+          <h2>Discutons de votre <span class="red">projet</span></h2>
+          <p>De l'idée initiale à la livraison, je vous accompagne sur la conception, la coordination et la mise en ligne de votre site.</p>
+          <div class="contact-infos">
+            <div class="contact-info">
+              <div class="c-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                  <polyline points="22,6 12,13 2,6"/>
+                </svg>
+              </div>
+              <div>
+                <span class="c-label">Email</span>
+                <span class="c-val">leo@exemple.fr</span>
+              </div>
+            </div>
+            <div class="contact-info">
+              <div class="c-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 014.5 12.5a19.79 19.79 0 01-3.07-8.67A2 2 0 013.41 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L7.91 9.91a16 16 0 006.16 6.16l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/>
+                </svg>
+              </div>
+              <div>
+                <span class="c-label">Téléphone</span>
+                <span class="c-val">+33 6 XX XX XX XX</span>
+              </div>
+            </div>
+          </div>
+          <div class="availability">
+            <span class="avail-dot"></span>
+            Disponible pour nouveaux projets en 2026
+          </div>
+        </div>
+        <div class="contact-right">
+          <form id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="field">
+                <label for="name">Nom complet <span class="req">*</span></label>
+                <input type="text" id="name" name="name" placeholder="Jean Dupont" required autocomplete="name">
+              </div>
+              <div class="field">
+                <label for="email">Email <span class="req">*</span></label>
+                <input type="email" id="email" name="email" placeholder="jean@exemple.fr" required autocomplete="email">
+              </div>
+            </div>
+            <div class="field">
+              <label for="budget">Budget estimé</label>
+              <div class="select-wrap">
+                <select id="budget" name="budget">
+                  <option value="">Sélectionnez votre budget</option>
+                  <option value="<1k">Moins de 1 000€</option>
+                  <option value="1k-2.5k">1 000€ — 2 500€</option>
+                  <option value="2.5k-5k">2 500€ — 5 000€</option>
+                  <option value="5k+">5 000€ et plus</option>
+                </select>
+                <svg class="sel-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+              </div>
+            </div>
+            <div class="field">
+              <label for="message">Votre projet <span class="req">*</span></label>
+              <textarea id="message" name="message" rows="5" placeholder="Décrivez votre projet, vos objectifs, vos délais..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn--red btn--lg btn--full">
+              Envoyer ma demande
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/>
+              </svg>
+            </button>
+            <p class="form-note">100% gratuit et sans engagement</p>
+          </form>
+          <div class="form-success" id="formSuccess">
+            <div class="fs-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#E50914" stroke-width="2.5"><path d="M20 7L9 18l-5-5"/></svg>
+            </div>
+            <h3>Message envoyé !</h3>
+            <p>Merci ! Je vous contacte sous 24h.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#" class="logo">LÉO<span>.</span></a>
+          <p>Web designer & pilote de projets digitaux. Je conçois des expériences web premium et j'en coordonne la réalisation.</p>
+          <div class="socials">
+            <a href="#" class="social" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </a>
+            <a href="#" class="social" aria-label="Dribbble">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 24C5.385 24 0 18.615 0 12S5.385 0 12 0s12 5.385 12 12-5.385 12-12 12zm10.12-10.358c-.35-.11-3.17-.953-6.384-.438 1.34 3.684 1.887 6.684 1.992 7.308a10.22 10.22 0 004.395-6.87zm-6.115 7.808c-.153-.9-.75-4.032-2.19-7.77l-.066.02c-5.79 2.015-7.86 6.025-8.04 6.4a10.161 10.161 0 006.29 2.166c1.42 0 2.77-.29 4-.816zm-11.62-2.073c.232-.4 3.045-5.055 8.332-6.765.135-.045.27-.084.405-.12a28.5 28.5 0 00-.7-1.332c-5.157 1.545-10.13 1.48-10.58 1.472a10.22 10.22 0 002.543 6.745zM1.93 11.12c.462.008 4.698.026 9.535-1.26A41.38 41.38 0 008.26 4.26 10.24 10.24 0 001.93 11.12zM10.27 3.5c.122.2 2.08 3.505 3.065 6.95 2.847-.896 5.1-2.296 5.515-2.572A10.186 10.186 0 0010.27 3.5zm10.172 5.612c-.47.303-2.874 1.783-5.876 2.782.162.458.315.923.453 1.39.054.188.108.373.158.556 3.398-.428 6.787.258 7.127.326a10.24 10.24 0 00-1.862-5.054z"/></svg>
+            </a>
+            <a href="#" class="social" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h5>Navigation</h5>
+          <ul>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#process">Processus</a></li>
+            <li><a href="#testimonials">Avis clients</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Légal</h5>
+          <ul>
+            <li><a href="#">Mentions légales</a></li>
+            <li><a href="#">Politique de confidentialité</a></li>
+            <li><a href="#">CGV</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Léo Antoine — Tous droits réservés</p>
+        <p>Pensé avec exigence, livré avec <span class="red">soin</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
